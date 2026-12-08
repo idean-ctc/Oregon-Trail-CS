@@ -1,0 +1,15 @@
+/workspaces/Oregon-Trail-CS/bin/Debug/net10.0/Oregon-Trail-CS
+/workspaces/Oregon-Trail-CS/bin/Debug/net10.0/Oregon-Trail-CS.deps.json
+/workspaces/Oregon-Trail-CS/bin/Debug/net10.0/Oregon-Trail-CS.runtimeconfig.json
+/workspaces/Oregon-Trail-CS/bin/Debug/net10.0/Oregon-Trail-CS.dll
+/workspaces/Oregon-Trail-CS/bin/Debug/net10.0/Oregon-Trail-CS.pdb
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.AssemblyInfoInputs.cache
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.AssemblyInfo.cs
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.csproj.CoreCompileInputs.cache
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.sourcelink.json
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.dll
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/refint/Oregon-Trail-CS.dll
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.pdb
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/Oregon-Trail-CS.genruntimeconfig.cache
+/workspaces/Oregon-Trail-CS/obj/Debug/net10.0/ref/Oregon-Trail-CS.dll
